@@ -21,30 +21,6 @@ For each bit, the BSC flips it independently with probability `p`.
 
 ## Requirements and running
 
-Install the required libraries:
-
-```bash
-py -m pip install -r requirements.txt
-```
-
-Run the Hamming(7,4) tests:
-
-```bash
-py hamming74.py
-```
-
-Run the Hamming(15,11) tests:
-
-```bash
-py hamming1511.py
-```
-
-Run the simulation and generate the plot:
-
-```bash
-py experiment.py
-```
-
 ## Results
 
 The markers show simulated packet recovery percentages. The lines show theoretical probabilities.
