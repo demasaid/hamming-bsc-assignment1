@@ -19,7 +19,7 @@ For each bit, the BSC flips it independently with probability `p`.
 - `experiment.py`: packet simulation and plot generation.
 - `hamming_bsc_plot.png`: generated comparison plot.
 
-## Requirements and running
+
 
 ## Results
 
@@ -37,7 +37,7 @@ Hamming(7,4) sends 448 bits for 256 data bits, which is 75% more. Packet reliabi
 
 ### 2. Two errors in one block
 
-The decoder cannot identify that two errors occurred. It interprets the syndrome as a single error location and may flip a third bit.
+It interprets the syndrome as a single error location and always flips a third, correct bit.
 
 For example, `0000000` encodes data `0000`. If bits 1 and 2 flip, the receiver gets `1100000`. The syndrome indicates position 3, so the decoder flips bit 3 and obtains `1110000`. The decoded data is `1000`, which is incorrect.
 
